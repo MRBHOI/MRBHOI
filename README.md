@@ -1,109 +1,82 @@
 🔥 Kalpesh Bhoi
 Full-Stack Developer (Python) | ML & LLM Engineer | RAG + LangChain Enthusiast
-🚀 About Me
 
-I’m a passionate developer specializing in Python, Java, C++, Machine Learning, and LLM-based applications.
-I build intelligent and scalable systems using Django, Flask, Streamlit, LangChain, and Retrieval-Augmented Generation (RAG) for real-world AI solutions.
+## 🚀 About Me
 
-I enjoy solving complex problems, designing efficient backend architectures, and developing modern AI-powered applications.
+💻 Passionate **Full-Stack Developer & AI Engineer** specializing in:
 
-Currently exploring AI Agents, Vector Databases, and Full-Stack AI Development.
+### 👨‍💻 Programming Languages
+* Python, Java & C++
+* Machine Learning & LLM Applications
+* Django, Flask & Streamlit development
+* LangChain and Retrieval-Augmented Generation (RAG)
 
-🛠 Tech Stack
-Programming
+I enjoy building intelligent systems, scalable backend applications, and modern AI-powered solutions.
 
-Python
+🌱 Currently exploring:
 
-Java
+* AI Agents
+* Vector Databases
+* Advanced RAG Pipelines
+* Full-Stack AI Applications
 
-C++
 
-SQL (MySQL)
 
-HTML / CSS
+### ⚙️ Backend Development
+*MYSQL
+*PostgreSQL
+*MONGO DB
+### 🤖 AI / ML / LLM
 
-Frontend / UI
+* Machine Learning (Pandas, NumPy, Scikit-Learn)
+* Large Language Models (LLMs)
+* LangChain Framework
+* Retrieval-Augmented Generation (RAG)
+* FAISS & ChromaDB Vector Databases
+* Prompt Engineering
 
-HTML5
+### 🧰 Tools & Platforms
+## ⭐ Featured Projects
 
-CSS3
+### 🧬 Post Liver Transplant Disease Prediction Model
 
-Bootstrap
-
-Streamlit UI Components
-
-Backend
-
-Django (Python Web Framework)
-
-Flask (Lightweight Python Backend Framework)
-
-Streamlit (AI/ML Apps & Interactive Backend UI)
-
-Java backend development
-
-AI / ML / LLMs
-
-Machine Learning (Pandas, NumPy, Scikit-Learn)
-
-LLMs (OpenAI, Gemini, Llama, Groq)
-
-LangChain
-
-RAG Pipelines (FAISS, ChromaDB, Embeddings)
-
-Prompt Engineering
-
-Python Tools
-
-Jupyter Notebook
-
-Streamlit
-
-Tools & Platforms
-
-Git & GitHub
-
-VS Code
-
-MySQL Workbench
-
-⭐ Featured Projects
-📌 Post Liver Transplant Disease Prediction Model
-
-Machine learning system to predict post-transplant risk levels.
+✔ Machine learning healthcare prediction system
 ✔ Data preprocessing & feature engineering
-✔ ML model training & evaluation
-✔ Real-world healthcare prediction use case
+✔ Model training and evaluation
 
-📌 RAG-based Question Answering System
+---
 
-LLM-powered document Q&A application.
+### 🤖 RAG-Based Question Answering System
+
 ✔ LangChain + FAISS vector database
-✔ Semantic search & contextual responses
-✔ Custom prompt engineering
+✔ Semantic document search
+✔ Context-aware LLM responses
 
-📌 AI Web Applications (Django + Flask + Streamlit)
+---
 
-Full-stack AI applications with interactive dashboards.
-✔ ML prediction interfaces
-✔ Chatbots & document analysis systems
+### 📊 AI Web Applications (Django + Flask + Streamlit)
+
+✔ Interactive ML dashboards
+✔ AI chatbots & document analysis
 ✔ Responsive UI using Bootstrap
 
-🎯 Highlights
+---
 
-Built ML and LLM-powered RAG applications
+## 📊 GitHub Analytics
 
-Experience with Django, Flask & Streamlit full-stack AI apps
+## 🎯 Highlights
 
-Strong in Python, Java, C++, and problem-solving
+✅ Built ML & LLM-powered RAG applications
+✅ Experience with Django, Flask & Streamlit full-stack apps
+✅ Strong in Python, Java & C++
+✅ Backend development & AI integration
+✅ Passionate about scalable AI systems & clean code
 
-Hands-on with LangChain, embeddings, and vector databases
+---
 
-Passionate about AI, scalable backend systems, and clean code
+## 📬 Connect With Me
 
-📬 Connect
+Email:- kalpeshbhoi0312gmail.com
 
-Email: kalpeshbhoi0312@gmail.com
 
 
